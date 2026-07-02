@@ -1,5 +1,5 @@
-import type { Fertilizer } from '../data/fertilizers';
-import { BUILTIN_FERTILIZERS, DAP_P_FRACTION } from '../data/fertilizers';
+import type { Fertilizer } from './fertilizers';
+import { BUILTIN_FERTILIZERS, DAP_P_FRACTION } from './fertilizers';
 
 // ─── Core calculation ────────────────────────────────────────────────────────
 

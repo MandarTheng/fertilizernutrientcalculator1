@@ -4,7 +4,7 @@ import {
   Fertilizer,
   matchFertilizer,
   suggestFertilizers,
-} from './data/fertilizers';
+} from './fertilizers';
 import {
   CalcResult,
   calculateNutrients,
@@ -15,7 +15,7 @@ import {
   resultSentence,
   resultsToCsv,
   runUnitTests,
-} from './utils/calc';
+} from './calc';
 
 // ─── localStorage for custom fertilizers ────────────────────────────────────
 
