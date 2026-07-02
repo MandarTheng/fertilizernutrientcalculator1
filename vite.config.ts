@@ -10,7 +10,7 @@ const __dirname = path.dirname(__filename);
 
 // https://vite.dev/config/
 export default defineConfig({
-  // Pin root explicitly so Vite resolves ./src/main.tsx and ./favicon.svg
+  // Pin root explicitly so Vite resolves ./main.tsx and ./favicon.svg
   // relative to the project root regardless of the host's CWD (e.g. Vercel's
   // /vercel/path0/ build sandbox).
   root: __dirname,
@@ -18,7 +18,7 @@ export default defineConfig({
   plugins: [react(), tailwindcss(), viteSingleFile()],
   resolve: {
     alias: {
-      "@": path.resolve(__dirname, "src"),
+      "@": __dirname,
     },
   },
   build: {
