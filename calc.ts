@@ -58,7 +58,7 @@ export function calculateNutrients(f: Fertilizer, appliedKgHa: number): CalcResu
   };
 }
 
-export const fmt = (n: number) => n.toFixed(2);
+export const fmt = (n: number) => n.toFixed(3);
 
 export function resultSentence(r: CalcResult): string {
   return `${r.fertilizerName} — Applied: ${fmt(r.appliedKgHa)} kg/ha → N: ${fmt(
